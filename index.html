@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Hospital Appointment</title>
+
+  <link rel="stylesheet"
+  href="{{ url_for('static',
+  filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- STEP 1 -->
+
+  <div class="form-step active"
+       id="step1">
+
+    <h1>🏥 Hospital Appointment</h1>
+
+    <p class="subtitle">
+      Book your appointment easily
+    </p>
+
+<form action="/book" method="POST">
+
+    <!-- NAME -->
+
+    <label>Name</label>
+
+    <input type="text"
+           id="name"
+           name="name"
+           placeholder="Enter Your Name"
+           required>
+
+    <!-- PHONE -->
+
+    <label>Phone</label>
+
+    <input type="text"
+           id="phone"
+           name="phone"
+           placeholder="Enter Phone Number"
+           required>
+
+    <!-- DEPARTMENT -->
+
+    <label>Department</label>
+
+    <select id="department"
+            name="department">
+
+      <option>General</option>
+      <option>Cardiology</option>
+      <option>Neurology</option>
+      <option>Dental</option>
+      <option>Orthopedic</option>
+
+    </select>
+
+    <!-- DOCTORS -->
+
+    <label>Select Doctor</label>
+
+    <select name="doctor"
+            required>
+
+      <option value="">
+        Choose Doctor
+      </option>
+
+      <option>
+        Dr. Rajesh Kumar
+      </option>
+
+      <option>
+        Dr. Priya Sharma
+      </option>
+
+      <option>
+        Dr. Anil Reddy
+      </option>
+
+      <option>
+        Dr. Sneha Patel
+      </option>
+
+    </select>
+
+    <!-- DATE -->
+
+    <label>Date</label>
+
+    <input type="date"
+           id="date"
+           name="date"
+           required>
+
+    <!-- TIME -->
+
+    <label>Time</label>
+
+    <input type="time"
+           id="time"
+           name="time"
+           required>
+
+    <!-- BUTTON -->
+
+    <button type="submit">
+      Book Appointment
+    </button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>
